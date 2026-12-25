@@ -10,6 +10,17 @@ searching and replacing
 .find(' ')
 .replace(" befor ","after ")
 
+
+spliting and joining
+.split(",")
+",".join(list)
+
+
+checking method
+.start(" a")
+.end(" ")
+.isalpha()
+
 """
 
 str = input("Enter your name:")
